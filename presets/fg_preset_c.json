@@ -1,0 +1,5 @@
+{
+  "fg_preset": "C",
+  "verify_authenticode": true,
+  "backup_original_dll": true
+}
